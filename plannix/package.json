@@ -1,0 +1,1 @@
+{ "name": "plannix", "version": "1.0.0", "description": "Plannix: Task Manager, Daily Planner, Schedule, dan Productivity Tracker", "private": true, "scripts": { "start": "node server.js" }, "engines": { "node": ">=16" } }
